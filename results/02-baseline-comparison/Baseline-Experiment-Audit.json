@@ -1,0 +1,23 @@
+{
+  "purpose": "Controlled feature-ablation experiment",
+  "original_rows": 5630,
+  "fixed_dataset_rows": 5073,
+  "duplicates_removed_once": 557,
+  "features_compared": [
+    16,
+    18
+  ],
+  "additional_features": [
+    "NumberOfAddress",
+    "CashbackAmount"
+  ],
+  "same_rows_for_both_models": true,
+  "same_holdout_split_for_both_models": true,
+  "test_size": 0.2,
+  "threshold": 0.5,
+  "random_state": 42,
+  "python_version": "3.12.10",
+  "pandas_version": "2.2.3",
+  "numpy_version": "2.3.5",
+  "scikit_learn_version": "1.8.0"
+}

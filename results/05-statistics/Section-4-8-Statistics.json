@@ -1,0 +1,53 @@
+{
+  "spearman_permutation_vs_shap": {
+    "rho": 0.9442724458204333,
+    "p_value": 3.9239972054950866e-09,
+    "n_predictors": 18
+  },
+  "permutation_share_tenure": 0.4664419904723879,
+  "permutation_share_top3": 0.7043587538920059,
+  "added_features_share_shap": 0.1403460542465093,
+  "added_features_share_permutation": 0.12496369032851747,
+  "mean_tenure_shap_tenure_le_3": 4.008388135753152,
+  "mean_tenure_shap_tenure_gt_15": -3.469710312632073,
+  "mean_maritalstatus_shap_by_category": {
+    "Divorced": -0.2935113629589914,
+    "Married": -0.3933867325593465,
+    "Single": 0.7802488994660259
+  },
+  "lime_shap_agreement": {
+    "TP": {
+      "sign_matches": 10,
+      "terms": 10,
+      "top5_overlap": 4,
+      "sign_disagreements": []
+    },
+    "TN": {
+      "sign_matches": 9,
+      "terms": 10,
+      "top5_overlap": 2,
+      "sign_disagreements": [
+        "NumberOfDeviceRegistered <= 3.00"
+      ]
+    },
+    "FP": {
+      "sign_matches": 8,
+      "terms": 10,
+      "top5_overlap": 4,
+      "sign_disagreements": [
+        "NumberOfDeviceRegistered <= 3.00",
+        "DaySinceLastOrder <= 2.00"
+      ]
+    },
+    "FN": {
+      "sign_matches": 9,
+      "terms": 10,
+      "top5_overlap": 4,
+      "sign_disagreements": [
+        "2.00 < NumberOfAddress <= 3.00"
+      ]
+    }
+  },
+  "lime_shap_sign_matches_total": 36,
+  "lime_terms_total": 40
+}

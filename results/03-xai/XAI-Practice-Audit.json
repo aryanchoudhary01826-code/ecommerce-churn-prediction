@@ -1,0 +1,64 @@
+{
+  "status": "Practice; results",
+  "original_rows": 5630,
+  "clean_rows": 5073,
+  "training_rows": 4058,
+  "test_rows": 1015,
+  "features": [
+    "Tenure",
+    "PreferredLoginDevice",
+    "CityTier",
+    "WarehouseToHome",
+    "PreferredPaymentMode",
+    "Gender",
+    "HourSpendOnApp",
+    "NumberOfDeviceRegistered",
+    "PreferedOrderCat",
+    "SatisfactionScore",
+    "MaritalStatus",
+    "Complain",
+    "OrderAmountHikeFromlastYear",
+    "CouponUsed",
+    "OrderCount",
+    "DaySinceLastOrder",
+    "NumberOfAddress",
+    "CashbackAmount"
+  ],
+  "class_weight": "balanced",
+  "random_state": 42,
+  "threshold": 0.5,
+  "split_reference_verified": true,
+  "holdout_metrics_reference_verified": true,
+  "local_case_selection": "Lowest FixedRow for each available TP/TN/FP/FN category",
+  "python_version": "3.12.10",
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.2.3",
+  "scikit_learn_version": "1.8.0",
+  "methods": {
+    "permutation": {
+      "status": "completed",
+      "repeats": 10,
+      "scoring": "average_precision",
+      "n_explained": 1015
+    },
+    "shap": {
+      "status": "completed",
+      "explainer": "TreeExplainer; tree_path_dependent; raw log-odds",
+      "n_explained": 1015,
+      "encoded_features": 31,
+      "global_aggregation": "mean absolute per-row sum of signed dummy SHAP values",
+      "max_additivity_error": 4.263256414560601e-14,
+      "optional_warnings": []
+    },
+    "lime": {
+      "status": "completed",
+      "method": "LimeTabularExplainer; original features with training imputation; class 1",
+      "cases": 4,
+      "num_samples": 5000,
+      "max_decode_probability_error": 0.0,
+      "limitations": "Local perturbations may be unrealistic; report actual local R2 and prediction errors, including poor fidelity."
+    }
+  },
+  "shap_version": "0.54.1",
+  "lime_version": "0.2.0.1"
+}

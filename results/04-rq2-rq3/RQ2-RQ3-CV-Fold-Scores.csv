@@ -1,0 +1,151 @@
+Model,Fold,Metric,Score
+HGB 16 features (balanced),1,Accuracy,0.9576354679802955
+HGB 16 features (balanced),2,Accuracy,0.9743842364532019
+HGB 16 features (balanced),3,Accuracy,0.9655172413793104
+HGB 16 features (balanced),4,Accuracy,0.9783037475345168
+HGB 16 features (balanced),5,Accuracy,0.9773175542406312
+HGB 16 features (balanced),1,Precision,0.8705882352941177
+HGB 16 features (balanced),2,Precision,0.927710843373494
+HGB 16 features (balanced),3,Precision,0.8982035928143712
+HGB 16 features (balanced),4,Precision,0.95625
+HGB 16 features (balanced),5,Precision,0.9190751445086706
+HGB 16 features (balanced),1,Recall,0.8757396449704142
+HGB 16 features (balanced),2,Recall,0.9166666666666666
+HGB 16 features (balanced),3,Recall,0.8928571428571429
+HGB 16 features (balanced),4,Recall,0.9107142857142857
+HGB 16 features (balanced),5,Recall,0.9464285714285714
+HGB 16 features (balanced),1,F1,0.8731563421828908
+HGB 16 features (balanced),2,F1,0.9221556886227545
+HGB 16 features (balanced),3,F1,0.8955223880597015
+HGB 16 features (balanced),4,F1,0.9329268292682927
+HGB 16 features (balanced),5,F1,0.9325513196480938
+HGB 16 features (balanced),1,PR_AUC,0.9632143859951706
+HGB 16 features (balanced),2,PR_AUC,0.9806602703602818
+HGB 16 features (balanced),3,PR_AUC,0.9487890682083071
+HGB 16 features (balanced),4,PR_AUC,0.9681127689822127
+HGB 16 features (balanced),5,PR_AUC,0.972583731446618
+HGB 16 features (balanced),1,ROC_AUC,0.9897254046190217
+HGB 16 features (balanced),2,ROC_AUC,0.9955866644178333
+HGB 16 features (balanced),3,ROC_AUC,0.9807162534435262
+HGB 16 features (balanced),4,ROC_AUC,0.9920072047731622
+HGB 16 features (balanced),5,ROC_AUC,0.9956588427333108
+HGB 16 + NumberOfAddress (balanced),1,Accuracy,0.9704433497536946
+HGB 16 + NumberOfAddress (balanced),2,Accuracy,0.9842364532019704
+HGB 16 + NumberOfAddress (balanced),3,Accuracy,0.9645320197044335
+HGB 16 + NumberOfAddress (balanced),4,Accuracy,0.9792899408284024
+HGB 16 + NumberOfAddress (balanced),5,Accuracy,0.9763313609467456
+HGB 16 + NumberOfAddress (balanced),1,Precision,0.9263803680981595
+HGB 16 + NumberOfAddress (balanced),2,Precision,0.9523809523809523
+HGB 16 + NumberOfAddress (balanced),3,Precision,0.9074074074074074
+HGB 16 + NumberOfAddress (balanced),4,Precision,0.9565217391304348
+HGB 16 + NumberOfAddress (balanced),5,Precision,0.9186046511627907
+HGB 16 + NumberOfAddress (balanced),1,Recall,0.893491124260355
+HGB 16 + NumberOfAddress (balanced),2,Recall,0.9523809523809523
+HGB 16 + NumberOfAddress (balanced),3,Recall,0.875
+HGB 16 + NumberOfAddress (balanced),4,Recall,0.9166666666666666
+HGB 16 + NumberOfAddress (balanced),5,Recall,0.9404761904761905
+HGB 16 + NumberOfAddress (balanced),1,F1,0.9096385542168675
+HGB 16 + NumberOfAddress (balanced),2,F1,0.9523809523809523
+HGB 16 + NumberOfAddress (balanced),3,F1,0.8909090909090909
+HGB 16 + NumberOfAddress (balanced),4,F1,0.9361702127659575
+HGB 16 + NumberOfAddress (balanced),5,F1,0.9294117647058824
+HGB 16 + NumberOfAddress (balanced),1,PR_AUC,0.9759467206315967
+HGB 16 + NumberOfAddress (balanced),2,PR_AUC,0.9924157963012283
+HGB 16 + NumberOfAddress (balanced),3,PR_AUC,0.9650799354939955
+HGB 16 + NumberOfAddress (balanced),4,PR_AUC,0.9758100776725069
+HGB 16 + NumberOfAddress (balanced),5,PR_AUC,0.9680315086469119
+HGB 16 + NumberOfAddress (balanced),1,ROC_AUC,0.9946144054163694
+HGB 16 + NumberOfAddress (balanced),2,ROC_AUC,0.9985312306740878
+HGB 16 + NumberOfAddress (balanced),3,ROC_AUC,0.9884325631078877
+HGB 16 + NumberOfAddress (balanced),4,ROC_AUC,0.9905718788697513
+HGB 16 + NumberOfAddress (balanced),5,ROC_AUC,0.9923871439828886
+HGB 16 + CashbackAmount (balanced),1,Accuracy,0.9586206896551724
+HGB 16 + CashbackAmount (balanced),2,Accuracy,0.9743842364532019
+HGB 16 + CashbackAmount (balanced),3,Accuracy,0.9665024630541872
+HGB 16 + CashbackAmount (balanced),4,Accuracy,0.9792899408284024
+HGB 16 + CashbackAmount (balanced),5,Accuracy,0.9723865877712031
+HGB 16 + CashbackAmount (balanced),1,Precision,0.8802395209580839
+HGB 16 + CashbackAmount (balanced),2,Precision,0.94375
+HGB 16 + CashbackAmount (balanced),3,Precision,0.91875
+HGB 16 + CashbackAmount (balanced),4,Precision,0.9401197604790419
+HGB 16 + CashbackAmount (balanced),5,Precision,0.8888888888888888
+HGB 16 + CashbackAmount (balanced),1,Recall,0.8698224852071006
+HGB 16 + CashbackAmount (balanced),2,Recall,0.8988095238095238
+HGB 16 + CashbackAmount (balanced),3,Recall,0.875
+HGB 16 + CashbackAmount (balanced),4,Recall,0.9345238095238095
+HGB 16 + CashbackAmount (balanced),5,Recall,0.9523809523809523
+HGB 16 + CashbackAmount (balanced),1,F1,0.875
+HGB 16 + CashbackAmount (balanced),2,F1,0.9207317073170732
+HGB 16 + CashbackAmount (balanced),3,F1,0.8963414634146342
+HGB 16 + CashbackAmount (balanced),4,F1,0.9373134328358209
+HGB 16 + CashbackAmount (balanced),5,F1,0.9195402298850575
+HGB 16 + CashbackAmount (balanced),1,PR_AUC,0.9587795996538891
+HGB 16 + CashbackAmount (balanced),2,PR_AUC,0.9833371315963833
+HGB 16 + CashbackAmount (balanced),3,PR_AUC,0.9481124709948254
+HGB 16 + CashbackAmount (balanced),4,PR_AUC,0.9635076855617037
+HGB 16 + CashbackAmount (balanced),5,PR_AUC,0.9693595033056606
+HGB 16 + CashbackAmount (balanced),1,ROC_AUC,0.9864520821967632
+HGB 16 + CashbackAmount (balanced),2,ROC_AUC,0.9961418451678192
+HGB 16 + CashbackAmount (balanced),3,ROC_AUC,0.9817141732726148
+HGB 16 + CashbackAmount (balanced),4,ROC_AUC,0.9879896994258697
+HGB 16 + CashbackAmount (balanced),5,ROC_AUC,0.9932173815152538
+HGB 18 features (balanced),1,Accuracy,0.967487684729064
+HGB 18 features (balanced),2,Accuracy,0.9812807881773399
+HGB 18 features (balanced),3,Accuracy,0.9645320197044335
+HGB 18 features (balanced),4,Accuracy,0.9783037475345168
+HGB 18 features (balanced),5,Accuracy,0.9714003944773175
+HGB 18 features (balanced),1,Precision,0.9146341463414634
+HGB 18 features (balanced),2,Precision,0.9461077844311377
+HGB 18 features (balanced),3,Precision,0.9125
+HGB 18 features (balanced),4,Precision,0.9451219512195121
+HGB 18 features (balanced),5,Precision,0.8971428571428571
+HGB 18 features (balanced),1,Recall,0.8875739644970414
+HGB 18 features (balanced),2,Recall,0.9404761904761905
+HGB 18 features (balanced),3,Recall,0.8690476190476191
+HGB 18 features (balanced),4,Recall,0.9226190476190477
+HGB 18 features (balanced),5,Recall,0.9345238095238095
+HGB 18 features (balanced),1,F1,0.9009009009009009
+HGB 18 features (balanced),2,F1,0.9432835820895522
+HGB 18 features (balanced),3,F1,0.8902439024390244
+HGB 18 features (balanced),4,F1,0.9337349397590361
+HGB 18 features (balanced),5,F1,0.9154518950437318
+HGB 18 features (balanced),1,PR_AUC,0.9685458214010434
+HGB 18 features (balanced),2,PR_AUC,0.9906860284242432
+HGB 18 features (balanced),3,PR_AUC,0.9551179277475466
+HGB 18 features (balanced),4,PR_AUC,0.9720011126815434
+HGB 18 features (balanced),5,PR_AUC,0.9697368172812366
+HGB 18 features (balanced),1,ROC_AUC,0.9922013792717557
+HGB 18 features (balanced),2,ROC_AUC,0.9980884915949851
+HGB 18 features (balanced),3,ROC_AUC,0.9847009051554506
+HGB 18 features (balanced),4,ROC_AUC,0.9896290667567263
+HGB 18 features (balanced),5,ROC_AUC,0.9918664865473377
+HGB 18 features (no class weighting),1,Accuracy,0.9714285714285714
+HGB 18 features (no class weighting),2,Accuracy,0.9832512315270936
+HGB 18 features (no class weighting),3,Accuracy,0.9635467980295567
+HGB 18 features (no class weighting),4,Accuracy,0.97534516765286
+HGB 18 features (no class weighting),5,Accuracy,0.9773175542406312
+HGB 18 features (no class weighting),1,Precision,0.9605263157894737
+HGB 18 features (no class weighting),2,Precision,0.9808917197452229
+HGB 18 features (no class weighting),3,Precision,0.9337748344370861
+HGB 18 features (no class weighting),4,Precision,0.949685534591195
+HGB 18 features (no class weighting),5,Precision,0.9289940828402367
+HGB 18 features (no class weighting),1,Recall,0.863905325443787
+HGB 18 features (no class weighting),2,Recall,0.9166666666666666
+HGB 18 features (no class weighting),3,Recall,0.8392857142857143
+HGB 18 features (no class weighting),4,Recall,0.8988095238095238
+HGB 18 features (no class weighting),5,Recall,0.9345238095238095
+HGB 18 features (no class weighting),1,F1,0.9096573208722741
+HGB 18 features (no class weighting),2,F1,0.9476923076923077
+HGB 18 features (no class weighting),3,F1,0.8840125391849529
+HGB 18 features (no class weighting),4,F1,0.9235474006116208
+HGB 18 features (no class weighting),5,F1,0.9317507418397626
+HGB 18 features (no class weighting),1,PR_AUC,0.9709366966027206
+HGB 18 features (no class weighting),2,PR_AUC,0.9948605466395894
+HGB 18 features (no class weighting),3,PR_AUC,0.960759598014846
+HGB 18 features (no class weighting),4,PR_AUC,0.9678136079031379
+HGB 18 features (no class weighting),5,PR_AUC,0.9717507976021822
+HGB 18 features (no class weighting),1,ROC_AUC,0.9925371046483976
+HGB 18 features (no class weighting),2,ROC_AUC,0.9989388317310396
+HGB 18 features (no class weighting),3,ROC_AUC,0.9866897172091978
+HGB 18 features (no class weighting),4,ROC_AUC,0.9870046718450974
+HGB 18 features (no class weighting),5,ROC_AUC,0.9920986716199482

@@ -1,0 +1,17 @@
+{
+  "purpose": "RQ2 separate feature effects; RQ3 class weighting and training-selected threshold",
+  "dataset_rows": 5073,
+  "training_rows": 4058,
+  "test_rows": 1015,
+  "random_state": 42,
+  "threshold_grid": "0.01 to 0.99 in steps of 0.01",
+  "threshold_rule": "maximum F1 on five-fold out-of-fold probabilities within the training partition",
+  "reference_results_reproduced": {
+    "HGB 16 features (balanced)": true,
+    "HGB 18 features (balanced)": true
+  },
+  "python_version": "3.13.18",
+  "pandas_version": "3.0.5",
+  "numpy_version": "2.5.3",
+  "scikit_learn_version": "1.8.0"
+}
